@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://*.basemaps.cartocdn.com; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; font-src 'self'">
+  <title>Wien Anders – der City Guide für das Ungewöhnliche</title>
+  <meta name="description" content="Ein visueller City Guide zu den ungewöhnlichsten Orten Wiens: Grüfte, Bunker, Sagen und Kuriositäten – mit geführten Touren und Stempelpass.">
+  <meta name="theme-color" content="#07060d">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Wien Anders">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <main id="view" tabindex="-1"></main>
+  <div id="overlay"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <nav class="tabbar" aria-label="Hauptnavigation">
+    <a href="#/" data-tab="home"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 6.9H22l-6 4.6 2.3 7.1L12 16.2 5.7 20.6 8 13.5 2 8.9h7.6z"/></svg><span>Entdecken</span></a>
+    <a href="#/karte" data-tab="karte"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>Karte</span></a>
+    <a href="#/touren" data-tab="touren"><svg viewBox="0 0 24 24"><path d="M5 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm14 14a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM6 7v3a4 4 0 0 0 4 4h4a3 3 0 0 1 3 3v0h2v0a5 5 0 0 0-5-5h-4a2 2 0 0 1-2-2V7z"/></svg><span>Touren</span></a>
+    <a href="#/pass" data-tab="pass"><svg viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm6 5a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm-4 11v1.5h8V18z"/></svg><span>Pass</span></a>
+  </nav>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
