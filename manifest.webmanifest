@@ -1,0 +1,17 @@
+{
+  "name": "Wien Anders – City Guide",
+  "short_name": "Wien Anders",
+  "description": "Die ungewöhnlichsten Orte Wiens mit geführten Touren und Stempelpass.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07060d",
+  "theme_color": "#07060d",
+  "lang": "de",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
